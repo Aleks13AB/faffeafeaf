@@ -1,0 +1,53 @@
+*{
+    font-family: "Georgia";
+    color: white;
+}
+
+header, footer {
+    background-color: maroon;
+    text-align: center;
+    padding: 2px;
+}
+
+.lewy, .srodek, .prawy{
+    background-color: lightsalmon;
+    height: 527px;
+}
+
+.lewy, .prawy {
+    width: 15%;
+}
+
+.srodek {
+    width: 70%;
+}
+
+.miniatury {
+    background-color: maroon;
+    height: 70px;
+}
+
+button {
+    background-color: lightsalmon;
+    color: maroon;
+    border: 0;
+    font-size: 400%;
+    display:block;
+    margin: auto;
+    padding-top: 210px;
+}
+
+    @keyframes mymove {
+        from {padding-left: 50px;}
+        to {padding-left: 0px;}
+    }
+
+.miniatury.img {
+    {
+ animation-name: mymove;
+ animation-duration: 4s;
+ animation-timing-function: linear;
+}
+}
+    height: 70px;
+    animation-duration: 4s;
